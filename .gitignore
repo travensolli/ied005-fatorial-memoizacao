@@ -1,0 +1,26 @@
+# Dependencias
+node_modules/
+
+# Saida de build
+dist/
+*.tsbuildinfo
+
+# Variaveis de ambiente
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Grafico gerado a cada execucao
+grafico_fatorial.html
