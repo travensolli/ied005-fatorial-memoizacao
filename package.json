@@ -1,0 +1,27 @@
+{
+  "name": "ied005-fatorial-memoizacao",
+  "version": "1.0.0",
+  "description": "Fatorial recursivo em TypeScript com e sem cache (memoizacao): benchmark de chamadas repetidas, grafico log-log e relatorio com a analise de complexidade.",
+  "keywords": [
+    "typescript",
+    "recursao",
+    "memoizacao",
+    "fatorial",
+    "benchmark"
+  ],
+  "author": "Gabriel Travensolli",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "tsx fatorial_view.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.3",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
